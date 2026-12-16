@@ -1,3 +1,1 @@
-src/neural-weights.js text eol=lf
-data/satr-bench-v1/** -text
-*.jsonl text eol=lf
+*.safetensors filter=lfs diff=lfs merge=lfs -text
