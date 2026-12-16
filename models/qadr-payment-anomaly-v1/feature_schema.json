@@ -1,0 +1,15 @@
+{
+  "features": [
+    "amount_vs_vendor_mean_ratio",
+    "amount_vs_vendor_max_ratio",
+    "is_new_vendor",
+    "is_new_account_for_vendor",
+    "account_changed",
+    "same_account_other_vendors_count",
+    "invoice_seen_before",
+    "same_amount_date_vendor_count",
+    "amount_zscore_vendor",
+    "missing_po_or_invoice",
+    "is_round_amount"
+  ]
+}
